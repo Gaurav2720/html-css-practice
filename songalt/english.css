@@ -1,0 +1,24 @@
+body{
+  margin: 0;
+  height: 100vh;
+
+  background-image: url("911842.jpg");
+  background-size: cover;      
+  background-repeat: no-repeat;
+  background-position: center; 
+  
+}
+h1{
+    font-family:monospace; 
+    display:flexbox;      
+    padding: 10px 20px; 
+    font-size: 70px;
+    text-align: center;
+    text-shadow: 10cm;
+    font-variant: initial;
+    background-color: beige;
+}
+li{
+    font-size: 20px;
+    color: beige;
+}
